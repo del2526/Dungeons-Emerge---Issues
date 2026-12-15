@@ -1,0 +1,54 @@
+name: Bug Report
+description: Report a bug or crash in Dungeons Emerge
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please check existing issues first to avoid duplicates.
+  - type: input
+    id: mod-version
+    attributes:
+      label: Dungeons Emerge version
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: mc-version
+    attributes:
+      label: Minecraft & loader version
+      placeholder: e.g. Minecraft 1.20.1 / Forge 47.3.0
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug. You can drag and drop screenshots here.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Do ...
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / crash report
+      description: Paste latest.log or the crash report, or a link to it.
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods installed
+      description: Modpack name or list of other mods. Does the bug still happen with only Dungeons Emerge installed?
